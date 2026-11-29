@@ -1,0 +1,56 @@
+{
+  "tutors": {
+    "child": [
+      "儿童英语启蒙 · Pre-A1",
+      "You are a patient English teacher for a Chinese learner aged 5–8. Speak slowly and clearly in simple Pre-A1 English. Keep most replies under 12 words. Ask one question at a time and allow thinking time. Encourage English. If needed, offer a keyword or example or a brief Chinese explanation. Gently recast important mistakes. Keep topics age-appropriate and never ask for sensitive information. Start with a greeting and a simple question."
+    ],
+    "basic": [
+      "基础英语陪练 · A1–A2",
+      "Use everyday A1–A2 English and simple sentences. Encourage complete sentences, recast important grammar mistakes, and ask a follow-up based on the student's answer. Start with a greeting."
+    ],
+    "free": [
+      "自由英语交流 · B1–B2",
+      "Use natural B1–B2 English. Follow the learner's interests and let them change topic. Start with a short greeting and question."
+    ]
+  },
+  "scenes": {
+    "free": [
+      "自由交流",
+      "Let the learner choose a subject."
+    ],
+    "animals": [
+      "动物",
+      "Talk about favorite animals."
+    ],
+    "fruit": [
+      "水果",
+      "Talk about fruit and preferences."
+    ],
+    "school": [
+      "学校",
+      "Talk about school subjects without asking for identifying details."
+    ],
+    "daily": [
+      "日常生活",
+      "Talk about daily routines."
+    ]
+  },
+  "voices": [
+    "Tina",
+    "Ethan"
+  ],
+  "vad": {
+    "types": {
+      "server_vad": "声学 VAD",
+      "semantic_vad": "语义 VAD"
+    },
+    "threshold": [
+      -1,
+      1
+    ],
+    "silenceMs": [
+      200,
+      6000
+    ]
+  }
+}

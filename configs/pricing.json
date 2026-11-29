@@ -1,0 +1,9 @@
+{
+  "qwen3.8-omni-flash-realtime": {
+    "currency": "CNY",
+    "inputAudio": null,
+    "outputAudio": null,
+    "inputText": null,
+    "outputText": null
+  }
+}

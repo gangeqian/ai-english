@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI English Tutor — Stage 0 · v__APP_VERSION__</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js?v=__APP_VERSION__"></script>
+</head>
+<body>
+<main>
+  <header><h1>AI English Tutor <small>Stage 0</small></h1><p>版本 v__APP_VERSION__ <span id="model"></span></p></header>
+  <div class="layout">
+    <section class="panel conversation">
+      <div class="row"><h2>实时口语对话</h2><output id="state" role="status">未连接</output></div>
+      <p id="notice" role="status"></p>
+      <div class="actions">
+        <button id="start" disabled>开始对话</button><button id="end" disabled>结束</button>
+        <button id="mute" disabled>静音</button><button id="interrupt" disabled>打断</button>
+      </div>
+      <div class="meters">
+        <label>麦克风 <meter id="local" min="0" max="0.18"></meter></label>
+        <label>老师音频 <meter id="remote" min="0" max="0.18"></meter></label>
+      </div>
+      <audio id="audio" autoplay controls hidden aria-label="老师音频播放器"></audio>
+      <div class="row"><h3>实时字幕</h3><button id="clear">清空字幕</button></div>
+      <p id="empty">开始对话后，字幕会显示在这里。</p>
+      <div id="chat" role="log" aria-label="对话字幕"></div>
+    </section>
+    <details class="panel" id="debug" open>
+      <summary>设置与调试</summary>
+      <fieldset id="settings">
+        <label>教师模式<select id="tutor"></select></label>
+        <label>话题<select id="scene"></select></label>
+        <label>音色<select id="voice"></select></label>
+        <label>VAD 类型<select id="vad"></select></label>
+        <label>灵敏度阈值<input id="threshold" type="number" value="0.5" step="0.05" required></label>
+        <label>静音等待（ms）<input id="silence" type="number" step="1" value="1000" required></label>
+        <label class="wide">教师 Prompt<textarea id="prompt" rows="5" maxlength="8000"></textarea></label>
+        <label id="access" class="wide" hidden>访问口令<input id="token" type="password" autocomplete="off"></label>
+      </fieldset>
+      <p class="hint">模型 VAD 自动回复。语速由 Prompt 引导。播放时间为音量估算。</p>
+      <div class="row"><h3>会话统计</h3><button id="export" disabled>导出 JSON</button></div>
+      <pre id="stats">N/A</pre>
+    </details>
+  </div>
+</main>
+</body>
+</html>
